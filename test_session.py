@@ -12,8 +12,8 @@ async def test_flush_and_rollback():
         task = Task(
             title="This task will be rolled back"
         )
-
-        session.add(task)
+    
+        session.add(task) # Add the task to the session
 
         print("Before flush:")
         print("Task ID:", task.id)
@@ -29,4 +29,4 @@ async def test_flush_and_rollback():
         print("Task was rolled back.")
 
 
-asyncio.run(test_flush_and_rollback())
+asyncio.run(test_flush_and_rollback()) # Run the test function
